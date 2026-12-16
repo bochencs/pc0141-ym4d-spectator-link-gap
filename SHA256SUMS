@@ -1,0 +1,8 @@
+2c2b87b99ebd7d10c84c40b8cdd43ff9e2affc1e4d736af7779b336fa50f0fd2  ./PROOF.md
+58e16f811c87792adbd5104e2cd6a2ac2432efba56f9473d6fae132001fe4473  ./README.md
+b5b079ea76552258c080092edf49396e5759b9a8dc8945243edcd8d719038429  ./lean/SpectatorLinkBounds.lean
+26ec42a0417fec12069e8ec167ba88c18796d5f45dc4008d903442d213bc7004  ./outputs/ibp_verify.txt
+12cb332f991b13df17e575580cb138de8c71c4eac6353e609f9d530a9c09ab21  ./outputs/intervals.txt
+fa57b563507f5995e53ff895e5d74c6e07d76636b2f61b964fec9dbfd9dead02  ./outputs/orbits.txt
+80a56ed935f96e9dfe64dac31a66a4e11b8d8613594309ebaccc7d5d11068dfc  ./scripts/certify_ym4d.py
+d0a3cf9827fe4cacfcbfeeac09581708d589cc87f24439c8b9a891b7417be4a1  ./scripts/verify_ibp.py

@@ -1,0 +1,10 @@
+SU 2 basis, Casimir, Ricci max error 4.440892098500626e-16
+SU 2 diagonal False step 1 max orbit residual 7.915014672323084e-17
+SU 2 diagonal False step 2 max orbit residual 2.9012572509354295e-17
+SU 2 diagonal True step 1 max orbit residual 5.785573842925773e-17
+SU 2 diagonal True step 2 max orbit residual 3.2634485391813683e-17
+SU 3 basis, Casimir, Ricci max error 6.661338147750939e-16
+SU 3 diagonal False step 1 max orbit residual 1.104319204982794e-17
+SU 3 diagonal False step 2 max orbit residual 1.2924028709206115e-17
+SU 3 diagonal True step 1 max orbit residual 8.749511531958021e-17
+SU 3 diagonal True step 2 max orbit residual 4.642926397079722e-17
